@@ -44,7 +44,7 @@
 <span class="store-cta is-pending store-cta--sm" data-surface="nav"><span class="pending-dot" aria-hidden="true"></span>Coming soon to the App Store</span>
 </div></header>
 <main id="main">
-<article class="doc wrap doc--prose"><h1>Terms of Use</h1><p class="muted doc-updated">Last updated: October 31, 2026</p><div class="legal-body">
+<article class="doc wrap doc--prose"><h1>Terms of Use</h1><p class="muted doc-updated">Last updated: November 25, 2026</p><div class="legal-body">
         <p>These terms apply to your use of Calens. By using the app, you agree to use it responsibly and only where permitted by law.</p>
         <h2>Age Eligibility</h2>
         <p>You must be at least 18 years old to use Calens. Calens is not intended for children or minors.</p>
@@ -57,11 +57,11 @@
         <h2>Free Use and AI Photo Analysis Allowances</h2>
         <p>Manual logging, barcode lookup, nutrition label scanning, the food library, progress review, and Apple Health features are free. AI photo analysis runs on a paid cloud service, so its use is limited:</p>
         <ul>
-          <li><strong>Free:</strong> one successful AI photo analysis in total. This is a one-time allowance, not a daily one.</li>
-          <li><strong>Calens Plus:</strong> up to 30 successful AI photo analyses per day while the subscription is active.</li>
+          <li><strong>Free:</strong> one successful AI photo analysis per local day.</li>
+          <li><strong>Calens Plus:</strong> up to 10 successful AI photo analyses per local day while the subscription is active.</li>
           <li><strong>AI credits:</strong> once your Free or Calens Plus allowance is used up, each additional successful AI photo analysis uses one AI credit.</li>
         </ul>
-        <p>A failed analysis does not count toward your allowance or use a credit. AI results are estimates; review and edit them before saving.</p>
+        <p>The daily count resets at local midnight. A failed or canceled analysis does not count toward your allowance or use a credit. The Free allowance requires a valid random wallet ID kept by the app and a successful Apple DeviceCheck verification. If either cannot be verified, Calens does not grant the Free allowance, and the failed verification itself spends no allowance or credit. An analysis may still use a separately verified purchased credit held by a valid wallet. Deleting or reinstalling the app, or replacing the wallet on a DeviceCheck-marked device, does not create another Free allowance for that local day. AI results are estimates; review and edit them before saving.</p>
         <h2>Calens Plus Subscriptions and Auto-Renewal</h2>
         <p>Calens Plus is an auto-renewable subscription sold through the App Store and available as a monthly or yearly plan. The price, currency, and billing period are shown on the purchase screen and in the App Store before you confirm.</p>
         <ul>
@@ -79,13 +79,13 @@
           <li>Credits do not expire. A failed analysis does not consume a credit.</li>
           <li>Credits are non-refundable except where Apple grants a refund under its own policies; request any refund through Apple.</li>
           <li>Credits are not transferable or redeemable for cash.</li>
-          <li>Your credit balance is kept on the Calens server. Credits are linked to a random ID in your iCloud Keychain, so they follow you to devices signed in to the same Apple Account when iCloud Keychain is on; otherwise they stay with that device. Because credits are consumable, Restore Purchases does not recreate them, and they are lost if you erase the device while iCloud Keychain is off.</li>
+          <li>Your credit balance is kept on the Calens server. Credits are linked to a random wallet ID in your iCloud Keychain, so they follow you to devices signed in to the same Apple Account when iCloud Keychain is on; otherwise they stay with that device.</li>
+          <li>Because credits are consumable, Restore Purchases does not itself recreate them. If the wallet is lost or replaced, Calens may use valid Apple-signed records of earlier credit purchases to recover the remaining balance into the current wallet. Recovery is unavailable until those records and the current wallet can be verified.</li>
         </ul>
         <h2>Apple Terms</h2>
         <p>Your use of Calens from the App Store is also subject to Apple Media Services terms and applicable App Store rules. Apple is not responsible for Calens maintenance or support.</p>
         <h2>Account Deletion</h2>
-        <p>Settings lets you remove app-owned local data; no Calens cloud account or sign-in exists. Deleting local data does not cancel a subscription and is not an App Store refund. Manage subscriptions or request any eligible refund through Apple.</p>
-                <p>To prevent stale credentials or duplicate Store transaction delivery from recreating deleted data or value, Calens retains a deletion block for no more than 24 hours and a versioned, purpose-scoped HMAC deletion marker for less than 72 hours. Limited Store owner-state metadata is removed within the same period. A field-minimal, owner-unlinkable replay fence may then remain for the life of the service; it cannot recreate a profile or credit balance and contains none of the account, App Account Token, product, or transaction-link fields listed in the Privacy Policy.</p>
+        <p>Settings lets you remove app-owned local profile, meal, photo, and progress data; no Calens cloud account or sign-in exists. Deleting local data does not cancel a subscription, create an App Store refund, remove either Keychain wallet record, delete the server-side allowance or credit records described in the Privacy Policy, or reset Apple's DeviceCheck bits. Deleting and reinstalling the app also does not reset the daily allowance. Manage subscriptions or request any eligible refund through Apple.</p>
         <h2>Support</h2>
         <p>Calens is provided by SULE ARSLAN, the developer and App Store seller of Calens.</p>
         <p>For questions, complaints, maintenance, or support requests, contact <a href="mailto:calens@oda.so">calens@oda.so</a>.</p>
